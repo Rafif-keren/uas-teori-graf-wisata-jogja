@@ -76,8 +76,4 @@ pip install -r requirements.txt
 python analisis_rute_wisata_jogja.py
 ```
 
-Skrip tambahan (opsional):
-- `python ekspor_data_excel_csv.py` — membangun ulang Excel & 6 CSV olahan
-- `python buat_ppt.py` — membangun ulang slide akademik `.pptx`
-- `python ekspor_rute_web.py && python buat_html_presentasi.py` — membangun ulang presentasi HTML 3D interaktif
-- `python buat_panduan_pdf.py` — membangun ulang HTML panduan terpadu
+Program utama [`analisis_rute_wisata_jogja.py`](analisis_rute_wisata_jogja.py) akan membaca data di folder `data/`, membangun graf berarah berbobot OpenStreetMap (LSCC), menjalankan **Algoritma Dijkstra (Min-Heap)** serta **Asymmetric TSP (Held-Karp DP, Nearest Neighbor, & Brute-Force)**, lalu menghasilkan ringkasan `output/hasil_analisis.json` dan seluruh 5 visualisasi 300 DPI di folder `output/`.

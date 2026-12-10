@@ -6,3 +6,9 @@ venv/
 .DS_Store
 Thumbs.db
 output/_panduan_temp.html
+output/rute_web_data.json
+buat_ppt.py
+buat_html_presentasi.py
+buat_panduan_pdf.py
+ekspor_rute_web.py
+ekspor_data_excel_csv.py
