@@ -1,0 +1,7 @@
+﻿Strategi / Skenario,Urutan Simpul,Total Jarak (km),Hemat Jarak vs Naif (%),Waktu Tempuh (menit),Hemat Waktu vs Naif (%),Estimasi BBM (Liter),Biaya BBM (Rp),Waktu Komputasi TSP (ms)
+1. Urutan Naif (Rating Tertinggi),V0 -> V5 -> V7 -> V1 -> V3 -> V9 -> V4 -> V6 -> V8 -> V2 -> V0,52.96,0.0,123.2,0.0,4.41,44136,-
+2. TSP Nearest Neighbor O(n^2),V0 -> V2 -> V6 -> V8 -> V4 -> V5 -> V9 -> V1 -> V3 -> V7 -> V0,40.94,22.7,102.9,16.5,3.41,34114,0.02
+3. TSP Held-Karp — Skenario A (Hemat BBM),V0 -> V7 -> V1 -> V3 -> V5 -> V9 -> V4 -> V8 -> V6 -> V2 -> V0,37.9,28.4,99.0,19.6,3.16,31580,3.14
+4. Kebalikan Arah Optimal (Searah Jarum Jam),V0 -> V2 -> V6 -> V8 -> V4 -> V9 -> V5 -> V3 -> V1 -> V7 -> V0,38.93,26.5,98.6,20.0,3.24,32442,-
+5. TSP Held-Karp — Skenario B (Rute Tercepat),V0 -> V7 -> V1 -> V3 -> V5 -> V9 -> V4 -> V8 -> V6 -> V2 -> V0,39.81,24.8,78.6,36.2,3.32,33174,3.14
+6. Benchmark: TSP Brute-Force O((n-1)!),V0 -> V7 -> V1 -> V3 -> V5 -> V9 -> V4 -> V8 -> V6 -> V2 -> V0,37.9,28.4,99.0,19.6,3.16,31580,433.7

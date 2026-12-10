@@ -1,0 +1,24 @@
+LINK DATABASE / DATASET PUBLIK YANG DIGUNAKAN
+Tugas Final Project UAS - Teori Graf dan Aplikasinya (TIN 6227)
+Topik: Optimasi Rute Wisata Sehari (One-Day Trip) Kota Yogyakarta
+       Menggunakan Algoritma Dijkstra dan Travelling Salesperson Problem (TSP)
+
+1. Dataset Destinasi Wisata Indonesia (Koordinat, Kategori, Rating, Harga Tiket)
+   - Nama Dataset : Indonesia Tourism Destination (oleh A. Prabowo / aprabowo)
+   - Platform     : Kaggle (Publik)
+   - Link Utama   : https://www.kaggle.com/datasets/aprabowo/indonesia-tourism-destination
+   - File Digunakan: tourism_with_id.csv (filter City == "Yogyakarta", 10 destinasi ikonik)
+   - Mirror CSV Langsung (GitHub):
+     https://raw.githubusercontent.com/halowisata/ViVe-Machine-Learning-Flask/HEAD/datasets/raw/tourism_with_id.csv
+
+2. Dataset Jaringan Jalan Kota Yogyakarta (Graf Berarah & Ruas Jalan Satu Arah)
+   - Nama Dataset : OpenStreetMap (OSM) - Jaringan Jalan Kota Yogyakarta & Sekitarnya
+   - Platform     : OpenStreetMap (Lisensi ODbL, Publik)
+   - Link Utama   : https://www.openstreetmap.org/
+   - Link Ekstrak Resmi Pulau Jawa (Geofabrik):
+     https://download.geofabrik.de/asia/indonesia.html
+   - Endpoint Query Overpass API:
+     https://overpass-api.de/api/interpreter
+     (Mirror digunakan saat ekstraksi: https://overpass.openstreetmap.fr/api/interpreter)
+   - Bounding Box : (-7.836, 110.346, -7.746, 110.420)
+   - Statistik Graf Aktif (LSCC): 46.565 simpul jalan, 94.051 sisi berarah (6.471 sisi satu arah)

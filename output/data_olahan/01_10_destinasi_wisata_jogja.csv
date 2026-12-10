@@ -1,0 +1,11 @@
+﻿Kode,Place_Id,Nama Destinasi,Nama Singkat,Kategori,Rating,Harga Tiket (Rp),Latitude,Longitude,OSM Node ID,Jarak Snap (m),Peran
+V0,103,Tugu Pal Putih Jogja,Tugu Pal Putih,Taman Hiburan,4.7,0,-7.7829437,110.3670548,1664896827,12.1,Start & Finish (Depot)
+V1,86,Keraton Yogyakarta,Keraton Yogyakarta,Budaya,4.6,15000,-7.8052845,110.3642031,13433053626,111.3,Tujuan Wisata
+V2,87,Sindu Kusuma Edupark (SKE),Sindu Kusuma Edupark,Taman Hiburan,4.2,20000,-7.7672973,110.3542486,3679663587,38.8,Tujuan Wisata
+V3,90,Kampung Wisata Taman Sari,Taman Sari,Taman Hiburan,4.6,5000,-7.8100673,110.3594581,719147670,149.8,Tujuan Wisata
+V4,93,Gembira Loka Zoo,Gembira Loka Zoo,Cagar Alam,4.5,60000,-7.8062344,110.3967977,6819154136,152.4,Tujuan Wisata
+V5,95,Desa Wisata Sungai Code Jogja Kota,Desa Wisata Code,Taman Hiburan,5.0,0,-7.8229089,110.3756894,5608758830,9.5,Tujuan Wisata
+V6,97,Monumen Yogya Kembali,Monumen Yogya Kembali,Budaya,4.5,15000,-7.7495904,110.3696068,7687468067,100.6,Tujuan Wisata
+V7,106,Kawasan Malioboro,Kawasan Malioboro,Taman Hiburan,4.8,0,-7.793167,110.3655238,1654257903,68.5,Tujuan Wisata
+V8,108,Embung Tambakboyo,Embung Tambakboyo,Taman Hiburan,4.4,0,-7.756227,110.4150131,4335053812,102.7,Tujuan Wisata
+V9,140,Bendung Lepen,Bendung Lepen,Taman Hiburan,4.6,0,-7.8316668,110.3945119,6820569571,63.6,Tujuan Wisata
