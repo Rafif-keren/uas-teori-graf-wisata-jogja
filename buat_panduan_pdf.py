@@ -323,7 +323,7 @@ td.asym-cell {{ background: #fee2e2; color: #b91c1c; font-weight: 800; }}
 <div class="cover-banner">
     <div class="cover-kicker">DOKUMEN DATA TERPADU PRESENTASI · FINAL PROJECT UAS TEORI GRAF (TIN 6227 · TI J 2025)</div>
     <h1>Optimasi Rute Wisata Sehari (One-Day Trip) Kota Yogyakarta</h1>
-    <p>Pemodelan Graf Berarah Berbobot pada Jaringan Jalan OpenStreetMap Menggunakan Algoritma Dijkstra &amp; Asymmetric TSP (Held-Karp DP) · Presentasi: Senin, 14 Desember 2026 (07.30–09.10 WIB)</p>
+    <p><b>Anggota:</b> Labib Nur Hidayat (25051130044) · Roihan Anwar (25051130047) · Rafif Athallah Pratama (25051130055) · Hanu Hermawan (25051130083)</p>
 </div>
 
 <div class="kpi-strip">
@@ -338,10 +338,10 @@ td.asym-cell {{ background: #fee2e2; color: #b91c1c; font-weight: 800; }}
     <div class="info-card">
         <h3>Link Database Publik (Wajib Kumpul Classroom)</h3>
         <ul>
+            <li><b>Repositori GitHub Proyek (Data Mentah, Olahan &amp; Kode):</b><br><span class="mono">https://github.com/Rafif-keren/uas-teori-graf-wisata-jogja</span></li>
             <li><b>Kaggle — Indonesia Tourism Destination (aprabowo):</b><br><span class="mono">https://www.kaggle.com/datasets/aprabowo/indonesia-tourism-destination</span></li>
-            <li><b>Mirror Raw CSV (tourism_with_id.csv):</b><br><span class="mono">https://raw.githubusercontent.com/halowisata/ViVe-Machine-Learning-Flask/HEAD/datasets/raw/tourism_with_id.csv</span></li>
             <li><b>OpenStreetMap &amp; Geofabrik Pulau Jawa:</b><br><span class="mono">https://www.openstreetmap.org/</span> · <span class="mono">https://download.geofabrik.de/asia/indonesia.html</span></li>
-            <li><b>Overpass API:</b> <span class="mono">https://overpass.openstreetmap.fr/api/interpreter</span><br>Bounding Box: <span class="mono">(-7.836, 110.346, -7.746, 110.420)</span></li>
+            <li><b>Overpass API:</b> <span class="mono">https://overpass.openstreetmap.fr/api/interpreter</span> (BBox: <span class="mono">-7.836, 110.346, -7.746, 110.420</span>)</li>
         </ul>
     </div>
     <div class="info-card">

@@ -274,6 +274,8 @@ def main():
     ws7 = wb.create_sheet("Info_Graf_&_Link_DB")
     h7 = ["Parameter / Sumber", "Nilai / Link Publik"]
     r7 = [
+        ["Anggota Kelompok (TI J 2025)", "Labib Nur Hidayat (25051130044), Roihan Anwar (25051130047), Rafif Athallah Pratama (25051130055), Hanu Hermawan (25051130083)"],
+        ["Repositori GitHub Kelompok", "https://github.com/Rafif-keren/uas-teori-graf-wisata-jogja"],
         ["Dataset 1 (Destinasi Wisata)", "Indonesia Tourism Destination (Kaggle - aprabowo)"],
         ["Link Kaggle Resmi", "https://www.kaggle.com/datasets/aprabowo/indonesia-tourism-destination"],
         ["Mirror Raw CSV (GitHub)", "https://raw.githubusercontent.com/halowisata/ViVe-Machine-Learning-Flask/HEAD/datasets/raw/tourism_with_id.csv"],

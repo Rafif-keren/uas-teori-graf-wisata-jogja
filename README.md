@@ -2,6 +2,14 @@
 **Tugas Final Project UAS — Teori Graf dan Aplikasinya (`TIN 6227`)**  
 Program Studi Teknologi Informasi · Universitas Negeri Yogyakarta · Semester 3 (`TI J 2025`)
 
+### Anggota Kelompok
+| Nama | NIM |
+| :--- | :---: |
+| Labib Nur Hidayat | `25051130044` |
+| Roihan Anwar | `25051130047` |
+| Rafif Athallah Pratama | `25051130055` |
+| Hanu Hermawan | `25051130083` |
+
 Proyek ini memodelkan jaringan jalan aktual **Kota Yogyakarta** dari **OpenStreetMap** sebagai **Graf Berarah Berbobot** (*Directed Weighted Graph*), menghitung matriks lintasan terpendek antar **10 destinasi ikonik Yogyakarta** (dari dataset publik Kaggle) menggunakan **Algoritma Dijkstra (Min-Heap)**, dan menentukan urutan kunjungan keliling optimal menggunakan **Asymmetric Travelling Salesperson Problem (Held-Karp Dynamic Programming)**.
 
 ---

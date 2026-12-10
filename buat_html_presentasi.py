@@ -16,16 +16,16 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 OUTPUT_DIR = os.path.join(BASE_DIR, "output")
 
 GROUP_INFO = {
-    "kelompok": "Kelompok [X]",
+    "kelompok": "Tim Penyusun",
     "kelas": "TI J 2025 · Semester 3",
     "matkul": "Teori Graf dan Aplikasinya (TIN 6227)",
     "institusi": "Teknologi Informasi · Universitas Negeri Yogyakarta",
     "tanggal": "14 Desember 2026",
     "anggota": [
-        ("Nama Anggota 1", "NIM 25xxxxxxxxx"),
-        ("Nama Anggota 2", "NIM 25xxxxxxxxx"),
-        ("Nama Anggota 3", "NIM 25xxxxxxxxx"),
-        ("Nama Anggota 4", "NIM 25xxxxxxxxx"),
+        ("Labib Nur Hidayat", "25051130044"),
+        ("Roihan Anwar", "25051130047"),
+        ("Rafif Athallah Pratama", "25051130055"),
+        ("Hanu Hermawan", "25051130083"),
     ],
 }
 
@@ -2052,6 +2052,7 @@ tour_opt, total_km = <span class="fn">tsp_held_karp_exact</span>(dist_matrix_km,
                 <div>
                     <div class="kicker" style="color:var(--gold);margin-bottom:16px;">Link Database Publik &amp; Referensi</div>
                     <ul class="clean-list" style="gap:14px;">
+                        <li style="color:#e2e8f0;"><strong style="color:#5eead4;">Repositori GitHub (Data &amp; Kode):</strong><br><span class="mono" style="font-size:15px;">https://github.com/Rafif-keren/uas-teori-graf-wisata-jogja</span></li>
                         <li style="color:#e2e8f0;"><strong style="color:#5eead4;">Kaggle Destinasi Wisata:</strong><br><span class="mono" style="font-size:15px;">https://www.kaggle.com/datasets/aprabowo/indonesia-tourism-destination</span></li>
                         <li style="color:#e2e8f0;"><strong style="color:#5eead4;">OpenStreetMap (Jaringan Jalan):</strong><br><span class="mono" style="font-size:15px;">https://www.openstreetmap.org/ · download.geofabrik.de/asia/indonesia.html</span></li>
                         <li style="color:#cbd5e1;"><strong style="color:#fff;">Munir, R. (2005).</strong> <em>Matematika Diskrit.</em> Bandung: Informatika Bandung.</li>
@@ -2272,7 +2273,7 @@ class InlineEditor {{
 
     restoreSaved() {{
         try {{
-            const saved = JSON.parse(localStorage.getItem('jogja_graf_edits') || '{{}}');
+            const saved = JSON.parse(localStorage.getItem('jogja_graf_edits_v2') || '{{}}');
             this.editables.forEach((el, idx) => {{
                 if (saved[idx] !== undefined) el.innerHTML = saved[idx];
             }});
@@ -2282,7 +2283,7 @@ class InlineEditor {{
     saveLocal() {{
         const map = {{}};
         this.editables.forEach((el, idx) => {{ map[idx] = el.innerHTML; }});
-        try {{ localStorage.setItem('jogja_graf_edits', JSON.stringify(map)); }} catch (_) {{}}
+        try {{ localStorage.setItem('jogja_graf_edits_v2', JSON.stringify(map)); }} catch (_) {{}}
     }}
 
     downloadHtml() {{

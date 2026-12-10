@@ -3,6 +3,17 @@ Tugas Final Project UAS - Teori Graf dan Aplikasinya (TIN 6227)
 Topik: Optimasi Rute Wisata Sehari (One-Day Trip) Kota Yogyakarta
        Menggunakan Algoritma Dijkstra dan Travelling Salesperson Problem (TSP)
 
+Anggota Kelompok (TI J 2025):
+- Labib Nur Hidayat      (25051130044)
+- Roihan Anwar           (25051130047)
+- Rafif Athallah Pratama (25051130055)
+- Hanu Hermawan          (25051130083)
+
+0. Repositori GitHub Kelompok (Berisi Data Mentah, Data Olahan Excel/CSV, & Kode Program)
+   - Link Repo    : https://github.com/Rafif-keren/uas-teori-graf-wisata-jogja
+   - Folder Data  : https://github.com/Rafif-keren/uas-teori-graf-wisata-jogja/tree/main/data
+   - Data Olahan  : https://github.com/Rafif-keren/uas-teori-graf-wisata-jogja/tree/main/output/data_olahan
+
 1. Dataset Destinasi Wisata Indonesia (Koordinat, Kategori, Rating, Harga Tiket)
    - Nama Dataset : Indonesia Tourism Destination (oleh A. Prabowo / aprabowo)
    - Platform     : Kaggle (Publik)

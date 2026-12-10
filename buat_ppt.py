@@ -27,16 +27,16 @@ OUTPUT_DIR = os.path.join(BASE_DIR, "output")
 # IDENTITAS KELOMPOK (UBAH SESUAI DATA KELOMPOK ANDA)
 # =============================================================================
 GROUP_INFO = {
-    "kelompok": "Kelompok [X]",
+    "kelompok": "Tim Penyusun",
     "kelas": "TI J 2025 · Semester 3",
     "matkul": "Teori Graf dan Aplikasinya (TIN 6227)",
     "institusi": "Program Studi Teknologi Informasi · Universitas Negeri Yogyakarta",
     "tanggal": "14 Desember 2026",
     "anggota": [
-        ("Nama Anggota 1", "NIM 25xxxxxxxxx"),
-        ("Nama Anggota 2", "NIM 25xxxxxxxxx"),
-        ("Nama Anggota 3", "NIM 25xxxxxxxxx"),
-        ("Nama Anggota 4", "NIM 25xxxxxxxxx"),
+        ("Labib Nur Hidayat", "25051130044"),
+        ("Roihan Anwar", "25051130047"),
+        ("Rafif Athallah Pratama", "25051130055"),
+        ("Hanu Hermawan", "25051130083"),
     ],
 }
 
@@ -801,9 +801,10 @@ def build_presentation():
     add_text(s, Inches(7.16), Inches(1.58), Inches(5.38), Inches(0.36),
              "Link Database Publik yang Digunakan", font_size=15, bold=True, color=C_NAVY)
     add_bullets(s, Inches(7.14), Inches(2.00), Inches(5.42), Inches(1.74), [
+        ("Repositori GitHub (Data & Kode): ", "https://github.com/Rafif-keren/uas-teori-graf-wisata-jogja"),
         ("Kaggle Destinasi Wisata: ", "https://www.kaggle.com/datasets/aprabowo/indonesia-tourism-destination"),
         ("OpenStreetMap (Jaringan Jalan): ", "https://www.openstreetmap.org/ · https://download.geofabrik.de/asia/indonesia.html"),
-    ], font_size=11.8, space_after=10)
+    ], font_size=11.0, space_after=6)
 
     add_box(s, Inches(6.92), Inches(4.04), Inches(5.86), Inches(2.78), C_CARD, border_color=C_BORDER, rounded=True)
     add_text(s, Inches(7.16), Inches(4.20), Inches(5.38), Inches(0.36),
